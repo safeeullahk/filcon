@@ -1,0 +1,53 @@
+# ------------------------
+# SYSTEM / OS
+# ------------------------
+*.log
+.DS_Store
+*.swp
+
+# ------------------------
+# IDE
+# ------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ------------------------
+# FLUTTER / DART
+# ------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+**/build/
+coverage/
+
+# ------------------------
+# ANDROID
+# ------------------------
+android/app/build/
+android/app/outputs/
+android/.gradle/
+.gradle/
+
+# ------------------------
+# SIGNING / SECURITY (CRITICAL)
+# ------------------------
+*.jks
+*.keystore
+key.properties
+upload-keystore.jks
+upload_certificate.pem
+
+# Firebase service accounts (NEVER COMMIT)
+service-account.json
+
+# ------------------------
+# SYMBOLS / OBFUSCATION
+# ------------------------
+app.*.symbols
+app.*.map.json

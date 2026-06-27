@@ -45,6 +45,7 @@ dependencies:
   flutter_quill: ^11.5.0
   image_picker: ^1.2.2
   image_cropper: ^12.2.1
+  flutter_quill_to_pdf: ^2.3.9
 flutter_launcher_icons:
   android: true
   ios: false

@@ -1,8 +1,14 @@
-# FilCon — Offline File Converter
+# FilCon · Offline file conversion and PDF tools
 
-> Convert images & documents instantly, offline, on-device.
+Turn several images into a PDF, convert files in batches or prepare a scanned page to share. FilCon processes files on the phone. The Flutter interface connects to native Android image processing through platform channels.
 
----
+[View the interface and scanning workflow](https://safeeullahk.github.io/app-development-portfolio/#filcon) · [More Flutter projects](https://safeeullahk.github.io/app-development-portfolio/)
+
+<img src="https://safeeullahk.github.io/app-development-portfolio/images/filcon/filcon-1.jpeg" width="230" alt="FilCon showing two selected images and the Convert to PDF button">
+
+## Try a conversion
+
+Choose two sample images, select PDF and run the conversion. Open the result and check that both pages appear in the intended order. Repeat in airplane mode to check offline conversion.
 
 ## ✨ Features
 - **Image conversion**: JPG ↔ PNG ↔ WEBP ↔ BMP ↔ GIF ↔ TIFF
@@ -59,8 +65,8 @@ lib/
 
 ### 1. Clone & Install
 ```bash
-git clone <repo>
-cd FilCon
+git clone https://github.com/safeeullahk/filcon.git
+cd filcon
 flutter pub get
 ```
 
